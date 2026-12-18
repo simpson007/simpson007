@@ -21,7 +21,7 @@ Full-Stack & AI Application Engineer based in Nanjing, China · 7+ years shippin
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | [**ai-realtime-chat**](https://github.com/simpson007/ai-realtime-chat) | 真人多人实时交流 + `@AI` 流式助手聊天室，含游客漏斗、原地重试、分级限流与 Docker/Nginx 生产部署 | Next.js 14 · Express · Socket.IO · OpenAI · Supabase |
-| [**ai-narrative-engine**](https://github.com/simpson007/ai-narrative-engine) | AI 交互式叙事与文字冒险引擎，内置状态机、实体管理、长上下文压缩、叙事校验与可插拔模组 | Go (Gin/GORM) · WebSocket · Vue 3 · Docker |
+| [**ai-narrative-engine**](https://github.com/simpson007/ai-narrative-engine) ([Live](https://story.justvibe.cloud/)) | 《宿命之下 (FateBound)》AI 交互式叙事与文字冒险引擎，内置状态机、实体管理、长上下文压缩、叙事校验与可插拔模组 | Go (Gin/GORM) · WebSocket · Vue 3 · Docker |
 | [**langgraph-rag-eval-starter**](https://github.com/simpson007/langgraph-rag-eval-starter) | LangGraph 原生 HITL 人工审批状态机 + Self-RAG 查询重写 + BM25/向量 RRF 混合检索与 20 题离线评测 | Python · FastAPI · LangGraph · SSE · Pytest |
 | [**silverbits**](https://github.com/simpson007/silverbits) | 跨平台个人记账应用，支持 CSV/XLSX 导入、PaddleOCR 截图识别、LLM 分类与 424 项属性测试 | UniApp (Vue 3) · Express 5 · PostgreSQL 17 · Vitest |
 | [**stacklens**](https://github.com/simpson007/stacklens) | 面向 AI 时代的多栈代码认读训练，每条结论绑定官方文档 URL 校验与 BYOK AI 助教 | Next.js 16 · TypeScript · Zod · Shiki |
